@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA San Andreas - Guida Completa Trucchi</title>
+    <style>
+        :root {
+            --bg-color: #0f0f0f;
+            --card-bg: #1e1e1e;
+            --accent-color: #ffce00;
+            --text-color: #ffffff;
+            --secondary-text: #bbbbbb;
+            --ps-blue: #003791;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container { max-width: 1000px; margin: auto; }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(to bottom, #222, #0f0f0f);
+            border-bottom: 4px solid var(--accent-color);
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+
+        h1 { margin: 0; font-size: 2.5em; color: var(--accent-color); text-transform: uppercase; }
+        
+        #searchBar {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            border: none;
+            background: var(--card-bg);
+            color: white;
+            font-size: 1.1em;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        h2 {
+            background: var(--ps-blue);
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 1.4em;
+            margin-top: 40px;
+        }
+
+        .cheat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .cheat-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            transition: transform 0.2s;
+        }
+
+        .cheat-card:hover { transform: translateY(-5px); border-color: var(--accent-color); }
+
+        .cheat-name {
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            display: block;
+            font-size: 1.1em;
+        }
+
+        /* Styling Tasti PlayStation */
+        .buttons-container { display: flex; flex-wrap: wrap; gap: 8px; }
+
+        .btn {
+            background: #333;
+            border: 1px solid #555;
+            border-radius: 5px;
+            padding: 5px 8px;
+            min-width: 28px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.9em;
+            box-shadow: 0 3px 0 #000;
+            display: inline-block;
+            cursor: default;
+        }
+
+        .btn-cross { color: #88aaff; border-color: #88aaff; } 
+        .btn-circle { color: #ff8888; border-color: #ff8888; }
+        .btn-square { color: #f48fb1; border-color: #f48fb1; }
+        .btn-triangle { color: #81c784; border-color: #81c784; }
+        .btn-dir { color: #fff; background: #000; }
+
+        footer { text-align: center; margin: 50px 0; color: var(--secondary-text); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>GTA San Andreas</h1>
+        <p>Tutti i Trucchi per Controller PlayStation</p>
+    </header>
+
+    <input type="text" id="searchBar" placeholder="Cerca un trucco (es: armi, vita, auto)..." onkeyup="searchCheat()">
+
+    <section class="category">
+        <h2>1. Salute e Personaggio</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card">
+                <span class="cheat-name">Salute, Armatura e $250.000</span>
+                <div class="buttons-container">
+                    <span class="btn">R1</span><span class="btn">R2</span><span class="btn">L1</span><span class="btn btn-cross">✕</span>
+                    <span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span>
+                    <span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Vita Infinita</span>
+                <div class="buttons-container">
+                    <span class="btn btn-dir">↓</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">→</span><span class="btn btn-dir">←</span>
+                    <span class="btn btn-dir">→</span><span class="btn">R1</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span><span class="btn btn-triangle">△</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Mai affamato</span>
+                <div class="buttons-container">
+                    <span class="btn btn-square">□</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-square">□</span><span class="btn">L2</span><span class="btn btn-dir">↑</span><span class="btn btn-cross">✕</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Adrenalina</span>
+                <div class="buttons-container">
+                    <span class="btn btn-cross">✕</span><span class="btn btn-cross">✕</span><span class="btn btn-square">□</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span><span class="btn btn-cross">✕</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Super pugno</span>
+                <div class="buttons-container">
+                    <span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-cross">✕</span><span class="btn btn-triangle">△</span><span class="btn">R1</span><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn">L2</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Resistenza infinita</span>
+                <div class="buttons-container">
+                    <span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-cross">✕</span><span class="btn">R2</span><span class="btn">R2</span><span class="btn">L2</span><span class="btn">L1</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Suicidio</span>
+                <div class="buttons-container">
+                    <span class="btn btn-dir">→</span><span class="btn">L2</span><span class="btn btn-dir">↓</span><span class="btn">R1</span><span class="btn btn-dir">←</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L1</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>2. Trucchi per le Armi</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card">
+                <span class="cheat-name">Set di armi 1</span>
+                <div class="buttons-container">
+                    <span class="btn">R1</span><span class="btn">R2</span><span class="btn">L1</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Set di armi 2</span>
+                <div class="buttons-container">
+                    <span class="btn">R1</span><span class="btn">R2</span><span class="btn">L1</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Set di armi 3</span>
+                <div class="buttons-container">
+                    <span class="btn">R1</span><span class="btn">R2</span><span class="btn">L1</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Munizioni infinite</span>
+                <div class="buttons-container">
+                    <span class="btn">L1</span><span class="btn">R1</span><span class="btn btn-square">□</span><span class="btn">R1</span><span class="btn btn-dir">←</span><span class="btn">R2</span><span class="btn">R1</span><span class="btn btn-dir">←</span><span class="btn btn-square">□</span><span class="btn btn-dir">↓</span><span class="btn">L1</span><span class="btn">L1</span>
+                </div>
+            </div>
+            <div class="cheat-card">
+                <span class="cheat-name">Mira automatica (manuale)</span>
+                <div class="buttons-container">
+                    <span class="btn btn-dir">↓</span><span class="btn btn-square">□</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L1</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>3. Trucchi per i Veicoli</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card"><span class="cheat-name">Rhino (Carro Armato)</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn btn-triangle">△</span><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Jetpack</span><div class="buttons-container"><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn">R2</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Hunter (Elicottero)</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn">R1</span><span class="btn">R2</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Hydra (Jet)</span><div class="buttons-container"><span class="btn btn-triangle">△</span><span class="btn btn-triangle">△</span><span class="btn btn-square">□</span><span class="btn btn-circle">○</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Monster Truck</span><div class="buttons-container"><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span><span class="btn">R1</span><span class="btn">R1</span><span class="btn">R1</span><span class="btn btn-dir">↓</span><span class="btn btn-triangle">△</span><span class="btn btn-triangle">△</span><span class="btn btn-cross">✕</span><span class="btn btn-circle">○</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Quad</span><div class="buttons-container"><span class="btn btn-dir">←</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-square">□</span><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span><span class="btn">R1</span><span class="btn">R2</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Hotring Racer</span><div class="buttons-container"><span class="btn">R1</span><span class="btn btn-circle">○</span><span class="btn">R2</span><span class="btn btn-dir">→</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn btn-cross">✕</span><span class="btn btn-cross">✕</span><span class="btn btn-square">□</span><span class="btn">R1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Stretch (Limousine)</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-dir">↑</span><span class="btn">L2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Tanker (Camion)</span><div class="buttons-container"><span class="btn">R1</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn">R2</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">→</span><span class="btn btn-square">□</span><span class="btn btn-dir">→</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Auto volanti</span><div class="buttons-container"><span class="btn btn-square">□</span><span class="btn btn-dir">↓</span><span class="btn">L2</span><span class="btn btn-dir">↑</span><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn btn-dir">↑</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">←</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Barche volanti</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-circle">○</span><span class="btn btn-dir">↑</span><span class="btn">L1</span><span class="btn btn-dir">→</span><span class="btn">R1</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span><span class="btn btn-square">□</span><span class="btn btn-triangle">△</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Tutti i veicoli con nitro</span><div class="buttons-container"><span class="btn btn-dir">←</span><span class="btn btn-triangle">△</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn btn-dir">↑</span><span class="btn btn-square">□</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↓</span><span class="btn btn-circle">○</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Auto super veloci</span><div class="buttons-container"><span class="btn btn-dir">→</span><span class="btn">R1</span><span class="btn btn-dir">↑</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn">R1</span><span class="btn">R1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Distruggi auto vicine</span><div class="buttons-container"><span class="btn">R2</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">R2</span><span class="btn btn-square">□</span><span class="btn btn-triangle">△</span><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span><span class="btn">L2</span><span class="btn">L1</span></div></div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>4. Polizia e Livello Ricercato</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card"><span class="cheat-name">Nessun livello ricercato</span><div class="buttons-container"><span class="btn">R1</span><span class="btn">R1</span><span class="btn btn-circle">○</span><span class="btn">R2</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Aumenta livello (+2 stelle)</span><div class="buttons-container"><span class="btn">R1</span><span class="btn">R1</span><span class="btn btn-circle">○</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Blocca livello ricercato</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span><span class="btn btn-dir">←</span><span class="btn btn-square">□</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Sei stelle (Massimo)</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span><span class="btn btn-dir">←</span><span class="btn btn-square">□</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">↓</span></div></div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>5. Trucchi Gameplay e Pedoni</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card"><span class="cheat-name">Tempo accelerato</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-circle">○</span><span class="btn">L1</span><span class="btn btn-square">□</span><span class="btn">L1</span><span class="btn btn-square">□</span><span class="btn btn-square">□</span><span class="btn btn-square">□</span><span class="btn">L1</span><span class="btn btn-triangle">△</span><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Rallenta gameplay</span><div class="buttons-container"><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↓</span><span class="btn btn-square">□</span><span class="btn">R2</span><span class="btn">R1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Pedoni armati</span><div class="buttons-container"><span class="btn">R2</span><span class="btn">R1</span><span class="btn btn-cross">✕</span><span class="btn btn-triangle">△</span><span class="btn btn-cross">✕</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Pedoni attaccano CJ</span><div class="buttons-container"><span class="btn btn-dir">↓</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-cross">✕</span><span class="btn">R2</span><span class="btn">R1</span><span class="btn">L2</span><span class="btn">L2</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Pedoni in rivolta</span><div class="buttons-container"><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-cross">✕</span><span class="btn">R2</span><span class="btn">R1</span><span class="btn">L2</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Tutti Elvis</span><div class="buttons-container"><span class="btn">L1</span><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn btn-square">□</span><span class="btn">L2</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Modalità Gang</span><div class="buttons-container"><span class="btn">L2</span><span class="btn btn-dir">↑</span><span class="btn">R1</span><span class="btn">R1</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">R1</span><span class="btn">R2</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↓</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Recluta chiunque (9mm)</span><div class="buttons-container"><span class="btn btn-dir">↓</span><span class="btn btn-square">□</span><span class="btn btn-dir">↑</span><span class="btn">R2</span><span class="btn">R2</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">→</span><span class="btn btn-dir">→</span><span class="btn btn-dir">↑</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Recluta chiunque (Razzo)</span><div class="buttons-container"><span class="btn">R2</span><span class="btn">R2</span><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">R1</span><span class="btn">L2</span><span class="btn btn-dir">↓</span><span class="btn btn-cross">✕</span></div></div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>6. Clima e Ambiente</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card"><span class="cheat-name">Soleggiato</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-triangle">△</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Molto soleggiato</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-dir">↓</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Nuvoloso</span><div class="buttons-container"><span class="btn">L2</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">←</span><span class="btn btn-square">□</span><span class="btn btn-dir">←</span><span class="btn">R2</span><span class="btn btn-square">□</span><span class="btn btn-cross">✕</span><span class="btn">R1</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Pioggia</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-circle">○</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Tempesta</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-cross">✕</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Nebbia</span><div class="buttons-container"><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-cross">✕</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Notte perenne</span><div class="buttons-container"><span class="btn btn-square">□</span><span class="btn">L1</span><span class="btn">R1</span><span class="btn btn-dir">→</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">↑</span><span class="btn">L1</span><span class="btn btn-dir">←</span><span class="btn btn-dir">←</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Alba arancione</span><div class="buttons-container"><span class="btn btn-dir">←</span><span class="btn btn-dir">←</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn btn-dir">→</span><span class="btn btn-square">□</span><span class="btn btn-square">□</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn btn-cross">✕</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Tempesta di sabbia</span><div class="buttons-container"><span class="btn btn-dir">↑</span><span class="btn btn-dir">↓</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">L2</span><span class="btn">R1</span><span class="btn">R2</span></div></div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>7. Statistiche e Abilità</h2>
+        <div class="cheat-grid">
+            <div class="cheat-card"><span class="cheat-name">Rispetto massimo</span><div class="buttons-container"><span class="btn">L1</span><span class="btn">R1</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↓</span><span class="btn">R2</span><span class="btn btn-cross">✕</span><span class="btn">L1</span><span class="btn btn-dir">↑</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Sex appeal massimo</span><div class="buttons-container"><span class="btn btn-circle">○</span><span class="btn btn-triangle">△</span><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-circle">○</span><span class="btn">R1</span><span class="btn">L2</span><span class="btn btn-dir">↑</span><span class="btn btn-triangle">△</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Muscoli massimi</span><div class="buttons-container"><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn btn-square">□</span><span class="btn btn-circle">○</span><span class="btn btn-dir">←</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Grasso massimo</span><div class="buttons-container"><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn btn-square">□</span><span class="btn btn-circle">○</span><span class="btn btn-dir">↓</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Magro massimo</span><div class="buttons-container"><span class="btn btn-triangle">△</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">↑</span><span class="btn btn-dir">←</span><span class="btn btn-dir">→</span><span class="btn btn-square">□</span><span class="btn btn-circle">○</span><span class="btn btn-dir">→</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Abilità guida massima</span><div class="buttons-container"><span class="btn btn-square">□</span><span class="btn">L2</span><span class="btn btn-cross">✕</span><span class="btn">R1</span><span class="btn">L2</span><span class="btn">L2</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn btn-dir">→</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+            <div class="cheat-card"><span class="cheat-name">Abilità armi massima</span><div class="buttons-container"><span class="btn btn-dir">↓</span><span class="btn btn-square">□</span><span class="btn btn-cross">✕</span><span class="btn btn-dir">←</span><span class="btn">R1</span><span class="btn">R2</span><span class="btn btn-dir">←</span><span class="btn btn-dir">↓</span><span class="btn btn-dir">↓</span><span class="btn">L1</span><span class="btn">L1</span><span class="btn">L1</span></div></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 - Guida definitiva GTA San Andreas - Creato per veri appassionati.</p>
+    </footer>
+</div>
+
+<script>
+    function searchCheat() {
+        let input = document.getElementById('searchBar').value.toLowerCase();
+        let cards = document.getElementsByClassName('cheat-card');
+        
+        for (let i = 0; i < cards.length; i++) {
+            let name = cards[i].getElementsByClassName('cheat-name')[0].innerText.toLowerCase();
+            if (name.includes(input)) {
+                cards[i].style.display = "";
+            } else {
+                cards[i].style.display = "none";
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
